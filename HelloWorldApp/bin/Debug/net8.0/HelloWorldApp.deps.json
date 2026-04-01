@@ -15,6 +15,7 @@
           "Dapper": "2.1.35",
           "FluentValidation": "11.9.2",
           "Humanizer.Core": "2.14.1",
+          "LiteDB": "5.0.11",
           "MailKit": "4.7.1",
           "MediatR": "12.4.0",
           "Microsoft.Data.OData": "5.8.4",
@@ -25,6 +26,7 @@
           "Serilog.Sinks.Console": "6.0.0",
           "Spectre.Console": "0.49.1",
           "System.Drawing.Common": "5.0.0",
+          "System.Linq.Dynamic.Core": "1.2.18",
           "log4net": "2.0.8"
         },
         "runtime": {
@@ -186,6 +188,14 @@
           "lib/netstandard2.1/Iced.dll": {
             "assemblyVersion": "1.17.0.0",
             "fileVersion": "1.17.0.0"
+          }
+        }
+      },
+      "LiteDB/5.0.11": {
+        "runtime": {
+          "lib/netstandard2.0/LiteDB.dll": {
+            "assemblyVersion": "5.0.11.0",
+            "fileVersion": "5.0.11.0"
           }
         }
       },
@@ -680,6 +690,14 @@
           }
         }
       },
+      "System.Linq.Dynamic.Core/1.2.18": {
+        "runtime": {
+          "lib/net6.0/System.Linq.Dynamic.Core.dll": {
+            "assemblyVersion": "1.2.18.0",
+            "fileVersion": "1.2.18.0"
+          }
+        }
+      },
       "System.Management/5.0.0": {
         "dependencies": {
           "System.CodeDom": "5.0.0"
@@ -843,6 +861,13 @@
       "sha512": "sha512-8x+HCVTl/HHTGpscH3vMBhV8sknN/muZFw9s3TsI8SA6+c43cOTCi2+jE4KsU8pNLbJ++iF2ZFcpcXHXtDglnw==",
       "path": "iced/1.17.0",
       "hashPath": "iced.1.17.0.nupkg.sha512"
+    },
+    "LiteDB/5.0.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6cL4bOmVCUB0gIK+6qIr68HeqjjHZicPDGQjvJ87mIOvkFsEsJWkIps3yoKNeLpHhJQur++yoQ9Q8gxsdos0xQ==",
+      "path": "litedb/5.0.11",
+      "hashPath": "litedb.5.0.11.nupkg.sha512"
     },
     "log4net/2.0.8": {
       "type": "package",
@@ -1074,6 +1099,13 @@
       "sha512": "sha512-SztFwAnpfKC8+sEKXAFxCBWhKQaEd97EiOL7oZJZP56zbqnLpmxACWA8aGseaUExciuEAUuR9dY8f7HkTRAdnw==",
       "path": "system.drawing.common/5.0.0",
       "hashPath": "system.drawing.common.5.0.0.nupkg.sha512"
+    },
+    "System.Linq.Dynamic.Core/1.2.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+RH90sKD6SK2c9MD2Xo2jz1hkAJYfgPVyW1VgAwiPURR+JzOJCdvsDBg2Iq97FmTymxlQBY76G1cMxsF6j+6tA==",
+      "path": "system.linq.dynamic.core/1.2.18",
+      "hashPath": "system.linq.dynamic.core.1.2.18.nupkg.sha512"
     },
     "System.Management/5.0.0": {
       "type": "package",

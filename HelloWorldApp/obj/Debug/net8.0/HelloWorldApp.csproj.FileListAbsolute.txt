@@ -139,3 +139,6 @@ C:\dev\test-repo\HelloWorldApp\obj\Debug\net8.0\refint\HelloWorldApp.dll
 C:\dev\test-repo\HelloWorldApp\obj\Debug\net8.0\HelloWorldApp.pdb
 C:\dev\test-repo\HelloWorldApp\obj\Debug\net8.0\HelloWorldApp.genruntimeconfig.cache
 C:\dev\test-repo\HelloWorldApp\obj\Debug\net8.0\ref\HelloWorldApp.dll
+C:\dev\test-repo\HelloWorldApp\bin\Debug\net8.0\LiteDB.dll
+C:\dev\test-repo\HelloWorldApp\bin\Debug\net8.0\System.Linq.Dynamic.Core.dll
+C:\dev\test-repo\HelloWorldApp\obj\Debug\net8.0\HelloWorldApp.sourcelink.json

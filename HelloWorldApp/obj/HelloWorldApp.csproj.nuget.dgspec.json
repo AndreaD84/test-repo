@@ -78,6 +78,10 @@
               "target": "Package",
               "version": "[2.14.1, )"
             },
+            "LiteDB": {
+              "target": "Package",
+              "version": "[5.0.11, )"
+            },
             "MailKit": {
               "target": "Package",
               "version": "[4.7.1, )"
@@ -117,6 +121,10 @@
             "System.Drawing.Common": {
               "target": "Package",
               "version": "[5.0.0, )"
+            },
+            "System.Linq.Dynamic.Core": {
+              "target": "Package",
+              "version": "[1.2.18, )"
             },
             "System.Net.Http": {
               "target": "Package",

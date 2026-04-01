@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "6VAuvrIeuZk=",
+  "dgSpecHash": "gejgZ4mHMp8=",
   "success": true,
   "projectFilePath": "C:\\dev\\test-repo\\HelloWorldApp\\HelloWorldApp.csproj",
   "expectedPackageFiles": [
@@ -16,6 +16,7 @@
     "C:\\Users\\utente\\.nuget\\packages\\gee.external.capstone\\2.3.0\\gee.external.capstone.2.3.0.nupkg.sha512",
     "C:\\Users\\utente\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\utente\\.nuget\\packages\\iced\\1.17.0\\iced.1.17.0.nupkg.sha512",
+    "C:\\Users\\utente\\.nuget\\packages\\litedb\\5.0.11\\litedb.5.0.11.nupkg.sha512",
     "C:\\Users\\utente\\.nuget\\packages\\log4net\\2.0.8\\log4net.2.0.8.nupkg.sha512",
     "C:\\Users\\utente\\.nuget\\packages\\mailkit\\4.7.1\\mailkit.4.7.1.nupkg.sha512",
     "C:\\Users\\utente\\.nuget\\packages\\mediatr\\12.4.0\\mediatr.12.4.0.nupkg.sha512",
@@ -90,6 +91,7 @@
     "C:\\Users\\utente\\.nuget\\packages\\system.io.filesystem.primitives\\4.3.0\\system.io.filesystem.primitives.4.3.0.nupkg.sha512",
     "C:\\Users\\utente\\.nuget\\packages\\system.io.filesystem.watcher\\4.0.0\\system.io.filesystem.watcher.4.0.0.nupkg.sha512",
     "C:\\Users\\utente\\.nuget\\packages\\system.linq\\4.3.0\\system.linq.4.3.0.nupkg.sha512",
+    "C:\\Users\\utente\\.nuget\\packages\\system.linq.dynamic.core\\1.2.18\\system.linq.dynamic.core.1.2.18.nupkg.sha512",
     "C:\\Users\\utente\\.nuget\\packages\\system.management\\5.0.0\\system.management.5.0.0.nupkg.sha512",
     "C:\\Users\\utente\\.nuget\\packages\\system.memory\\4.5.4\\system.memory.4.5.4.nupkg.sha512",
     "C:\\Users\\utente\\.nuget\\packages\\system.net.http\\4.3.0\\system.net.http.4.3.0.nupkg.sha512",
@@ -155,6 +157,18 @@
     {
       "code": "NU1904",
       "level": "Warning",
+      "message": "Il pacchetto 'LiteDB' 5.0.11 presenta una vulnerabilità nota di gravità critico, https://github.com/advisories/GHSA-3x49-g6rc-c284",
+      "projectPath": "C:\\dev\\test-repo\\HelloWorldApp\\HelloWorldApp.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\dev\\test-repo\\HelloWorldApp\\HelloWorldApp.csproj",
+      "libraryId": "LiteDB",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1904",
+      "level": "Warning",
       "message": "Il pacchetto 'log4net' 2.0.8 presenta una vulnerabilità nota di gravità critico, https://github.com/advisories/GHSA-2cwj-8chv-9pp9",
       "projectPath": "C:\\dev\\test-repo\\HelloWorldApp\\HelloWorldApp.csproj",
       "warningLevel": 1,
@@ -172,6 +186,30 @@
       "warningLevel": 1,
       "filePath": "C:\\dev\\test-repo\\HelloWorldApp\\HelloWorldApp.csproj",
       "libraryId": "System.Drawing.Common",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Il pacchetto 'System.Linq.Dynamic.Core' 1.2.18 presenta una vulnerabilità nota di gravità alta, https://github.com/advisories/GHSA-4cv2-4hjh-77rx",
+      "projectPath": "C:\\dev\\test-repo\\HelloWorldApp\\HelloWorldApp.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\dev\\test-repo\\HelloWorldApp\\HelloWorldApp.csproj",
+      "libraryId": "System.Linq.Dynamic.Core",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1904",
+      "level": "Warning",
+      "message": "Il pacchetto 'System.Linq.Dynamic.Core' 1.2.18 presenta una vulnerabilità nota di gravità critico, https://github.com/advisories/GHSA-w65q-jcmv-28gj",
+      "projectPath": "C:\\dev\\test-repo\\HelloWorldApp\\HelloWorldApp.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\dev\\test-repo\\HelloWorldApp\\HelloWorldApp.csproj",
+      "libraryId": "System.Linq.Dynamic.Core",
       "targetGraphs": [
         "net8.0"
       ]
